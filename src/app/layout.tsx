@@ -5,6 +5,10 @@ import "./globals.css";
 
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
+import CustomCursor from "@/components/CustomCursor";
+import ThreeHero from "@/components/ThreeHero";
+import SoundHover from "@/components/SoundHover";
+import SocialSidebar from "@/components/layout/SocialSidebar";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -150,8 +154,11 @@ export default function RootLayout({
 
       <body >
         <Navbar />
-
+          {/* <CustomCursor /> */}
+          <SocialSidebar />
         <main>
+          <ThreeHero />
+          <SoundHover />
           {children}
         </main>
 

@@ -79,9 +79,6 @@ const experienceHighlights = [
 export default function Home() {
   return (
     <main className="min-h-screen overflow-hidden bg-background text-foreground">
-
-  
-
       {/* HERO */}
       <section className="relative mx-auto flex min-h-[88vh] max-w-7xl items-center px-5 py-20 md:px-8">
         <div className="pointer-events-none absolute -left-40 top-10 h-80 w-80 rounded-full bg-accent/10 blur-[120px]" />
